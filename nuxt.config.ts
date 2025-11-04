@@ -14,5 +14,6 @@ export default defineNuxtConfig({
 
   hub: {
     database: true
-  }
+  },
+  css: ['~/assets/css/main.css']
 })
